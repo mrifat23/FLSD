@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>N-85 Exam Study Guide | Chapter 1</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        fdny: {
+                            50: '#fef2f2',
+                            100: '#fee2e2',
+                            500: '#ef4444',
+                            600: '#dc2626',
+                            700: '#b91c1c',
+                            800: '#991b1b',
+                            900: '#7f1d1d',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom scrollbar for a polished look */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+        
+        .active-nav-link {
+            color: #dc2626 !important;
+            background-color: #fef2f2 !important;
+            border-left-color: #dc2626 !important;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col">
+
+    <header class="bg-gradient-to-r from-fdny-900 to-fdny-700 text-white shadow-lg relative overflow-hidden shrink-0">
+        <!-- Background Pattern (Subtle) -->
+        <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#ffffff 1px, transparent 1px); background-size: 20px 20px;"></div>
+        
+        <div class="container mx-auto px-4 py-12 md:py-16 relative z-10 max-w-6xl">
+            <div class="flex items-center space-x-4 mb-4">
+                <div class="bg-white/20 p-3 rounded-lg backdrop-blur-sm">
+                    <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.879 16.121A3 3 0 1012.015 11L11 14H9c0 .768.293 1.536.879 2.121z"></path>
+                    </svg>
+                </div>
+                <span class="text-fdny-100 font-medium tracking-wider uppercase text-sm">N-85 Exam Preparation</span>
+            </div>
+            <h1 class="text-3xl md:text-5xl font-bold leading-tight mb-4">Comprehensive Fire Safety & Emergency Action Plan</h1>
+            <p class="text-fdny-50 text-lg max-w-3xl opacity-90">Chapter 1 Summary: Owner Obligations, Plan Contents, and Implementation Authority.</p>
+        </div>
+    </header>
+
+    <div class="container mx-auto px-4 py-10 max-w-6xl flex-grow flex flex-col md:flex-row gap-8 lg:gap-12 relative">
+        
+        <!-- Sidebar / Table of Contents -->
+        <aside class="w-full md:w-1/4 lg:w-1/4 shrink-0">
+            <div class="sticky top-8 bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+                <h3 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-4">Study Topics</h3>
+                <nav class="flex flex-col space-y-1" id="toc-nav">
+                    <a href="#occupancies" class="nav-link flex items-center px-3 py-2 text-sm text-slate-600 rounded-lg hover:bg-slate-50 border-l-2 border-transparent transition-colors">
+                        Occupancies Requiring a Plan
+                    </a>
+                    <a href="#obligations" class="nav-link flex items-center px-3 py-2 text-sm text-slate-600 rounded-lg hover:bg-slate-50 border-l-2 border-transparent transition-colors">
+                        Owner Obligations
+                    </a>
+                    <a href="#authority" class="nav-link flex items-center px-3 py-2 text-sm text-slate-600 rounded-lg hover:bg-slate-50 border-l-2 border-transparent transition-colors">
+                        Authority & Implementation
+                    </a>
+                    <a href="#communication" class="nav-link flex items-center px-3 py-2 text-sm text-slate-600 rounded-lg hover:bg-slate-50 border-l-2 border-transparent transition-colors">
+                        Communication
+                    </a>
+                    <a href="#contents" class="nav-link flex items-center px-3 py-2 text-sm text-slate-600 rounded-lg hover:bg-slate-50 border-l-2 border-transparent transition-colors">
+                        Plan Contents
+                    </a>
+                </nav>
+            </div>
+        </aside>
+
+        <main class="w-full md:w-3/4 lg:w-3/4 pb-20">
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                
+                <!-- Occupancies Section -->
+                <section id="occupancies" class="p-8 md:p-10 border-b border-slate-100 scroll-mt-6">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-indigo-50 p-2.5 rounded-lg mr-4">
+                            <svg class="w-6 h-6 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                        </div>
+                        <h2 class="text-2xl font-bold text-slate-800">Occupancies Requiring a Plan</h2>
+                    </div>
+                    <p class="text-slate-600 mb-6 leading-relaxed">
+                        As established in the 2008 New York City Fire Code, a Fire Safety and Evacuation plan is required for several occupancies, including:
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="bg-slate-50 p-5 rounded-xl border border-slate-100 hover:shadow-md transition-shadow">
+                            <h4 class="font-bold text-slate-900 flex items-center mb-2">
+                                <span class="bg-indigo-100 text-indigo-800 text-xs px-2 py-1 rounded mr-2">Group B</span> Office Buildings
+                            </h4>
+                            <p class="text-sm text-slate-600">Required if occupied by more than 500 persons on one or more floors (including street level) or by more than 100 persons on floors other than the street level.</p>
+                        </div>
+                        <div class="bg-slate-50 p-5 rounded-xl border border-slate-100 hover:shadow-md transition-shadow">
+                            <h4 class="font-bold text-slate-900 flex items-center mb-2">
+                                <span class="bg-green-100 text-green-800 text-xs px-2 py-1 rounded mr-2">Group B & E</span> Educational
+                            </h4>
+                            <p class="text-sm text-slate-600">Educational facilities, schools, and day care facilities require a plan.</p>
+                        </div>
+                        <div class="bg-slate-50 p-5 rounded-xl border border-slate-100 hover:shadow-md transition-shadow">
+                            <h4 class="font-bold text-slate-900 flex items-center mb-2">
+                                <span class="bg-amber-100 text-amber-800 text-xs px-2 py-1 rounded mr-2">Group M</span> Retail
+                            </h4>
+                            <p class="text-sm text-slate-600">Required if occupied by more than 500 persons total, more than 100 persons off street level, or if more than 25 persons are employed.</p>
+                        </div>
+                        <div class="bg-slate-50 p-5 rounded-xl border border-slate-100 hover:shadow-md transition-shadow">
+                            <h4 class="font-bold text-slate-900 flex items-center mb-2">
+                                <span class="bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded mr-2">Group R-1</span> Hotels/Lodging
+                            </h4>
+                            <p class="text-sm text-slate-600">Required for occupancies with more than 30 lodgers, or more than 15 lodgers above street level, for a period of 90 days or less.</p>
+                        </div>
+                    </div>
+                    <div class="mt-4 bg-slate-50 p-5 rounded-xl border border-slate-100">
+                        <h4 class="font-bold text-slate-900 mb-2">Other Triggers</h4>
+                        <p class="text-sm text-slate-600">Buildings with atriums (Group A, E, M), covered malls over 50,000 square feet, buildings greater than 6 stories or 75 feet in height (except Group R-2), and underground buildings occupied by more than 100 persons below street level.</p>
+                    </div>
+                    
+                    <div class="mt-6 flex items-start p-4 bg-fdny-50 text-fdny-800 rounded-lg border border-fdny-100">
+                        <svg class="w-5 h-5 mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"></path></svg>
+                        <p class="text-sm font-medium">Since 2011, high-rise office buildings must file a Comprehensive (Combined) Fire Safety and Emergency Action Plan.</p>
+                    </div>
+                </section>
+
+                <section id="obligations" class="p-8 md:p-10 border-b border-slate-100 scroll-mt-6">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-blue-50 p-2.5 rounded-lg mr-4">
+                            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path></svg>
+                        </div>
+                        <h2 class="text-2xl font-bold text-slate-800">Owner Obligations</h2>
+                    </div>
+                    <p class="text-slate-600 mb-6 leading-relaxed">
+                        Building owners have specific legal responsibilities regarding the Fire Department of New York (FDNY) plan:
+                    </p>
+                    
+                    <ul class="space-y-5">
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 w-1.5 h-1.5 rounded-full bg-fdny-500 mt-2 mr-3"></div>
+                            <div>
+                                <strong class="text-slate-800 block mb-1">Preparation and Maintenance</strong>
+                                <span class="text-slate-600 text-sm">Owners must prepare the plan, submit it for FDNY acceptance, and periodically review and amend it. A paper copy of the plan, including floor plans, must be kept at the Fire Command Center for inspection.</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 w-1.5 h-1.5 rounded-full bg-fdny-500 mt-2 mr-3"></div>
+                            <div>
+                                <strong class="text-slate-800 block mb-1">Building Information Card (BIC)</strong>
+                                <span class="text-slate-600 text-sm">A BIC must be maintained at the Fire Command Center to serve as a reference for first responders. The BIC must be 11" x 17", double-sided, laminated, and contain a color-coded plot plan and detailed building information.</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 w-1.5 h-1.5 rounded-full bg-fdny-500 mt-2 mr-3"></div>
+                            <div>
+                                <strong class="text-slate-800 block mb-1">Staff Designation</strong>
+                                <span class="text-slate-600 text-sm">The owner must designate competent Fire and Life Safety (FLS) staff, including an FLS Director, Deputy Directors, Evacuation Supervisors, Wardens, Searchers, Brigade members, and critical operations staff. The staff must possess the required Certificates of Fitness.</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 w-1.5 h-1.5 rounded-full bg-fdny-500 mt-2 mr-3"></div>
+                            <div>
+                                <strong class="text-slate-800 block mb-1">Training and Drills</strong>
+                                <span class="text-slate-600 text-sm">Owners must ensure that required drills and FLS staff training are conducted. These must be in the form of live instruction unless otherwise authorized.</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 w-1.5 h-1.5 rounded-full bg-fdny-500 mt-2 mr-3"></div>
+                            <div>
+                                <strong class="text-slate-800 block mb-1">Occupant Cooperation</strong>
+                                <span class="text-slate-600 text-sm">If an occupant fails to cooperate with the FDNY plan, the owner must notify the individual's employer. If uncorrected, the owner must notify the Fire Department.</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="flex-shrink-0 w-1.5 h-1.5 rounded-full bg-fdny-500 mt-2 mr-3"></div>
+                            <div>
+                                <strong class="text-slate-800 block mb-1">Neighboring Buildings</strong>
+                                <span class="text-slate-600 text-sm">Owners requiring a Comprehensive Plan must consult with neighboring buildings' owners when preparing their plan.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+                <section id="authority" class="p-8 md:p-10 border-b border-slate-100 scroll-mt-6">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-amber-50 p-2.5 rounded-lg mr-4">
+                            <svg class="w-6 h-6 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                        </div>
+                        <h2 class="text-2xl font-bold text-slate-800">Authority and Implementation</h2>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="border border-slate-100 p-5 rounded-xl bg-white shadow-sm">
+                            <h4 class="font-bold text-slate-800 mb-2">Absolute Authority</h4>
+                            <p class="text-sm text-slate-600">The ability of the FLS Director to implement the FDNY plan must not be subordinated to anyone else or impaired by owner notification procedures.</p>
+                        </div>
+                        <div class="border border-slate-100 p-5 rounded-xl bg-white shadow-sm">
+                            <h4 class="font-bold text-slate-800 mb-2">Chain of Command</h4>
+                            <p class="text-sm text-slate-600">In the absence of the FLS Director, a Deputy FLS Director assumes authority. If neither is required on duty, an FLS Building Evacuation Supervisor assumes authority.</p>
+                        </div>
+                        <div class="border border-slate-100 p-5 rounded-xl bg-white shadow-sm">
+                            <h4 class="font-bold text-slate-800 mb-2">Emergency Response</h4>
+                            <p class="text-sm text-slate-600">Any fire must be immediately reported to 911, and the FLS Director must report to 911 when the FDNY plan is implemented.</p>
+                        </div>
+                        <div class="border border-slate-100 p-5 rounded-xl bg-white shadow-sm">
+                            <h4 class="font-bold text-slate-800 mb-2">Compliance</h4>
+                            <p class="text-sm text-slate-600">All owners, FLS staff, and building occupants must comply with the orders of the Fire Department or incident commanders.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="communication" class="p-8 md:p-10 border-b border-slate-100 scroll-mt-6">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-teal-50 p-2.5 rounded-lg mr-4">
+                            <svg class="w-6 h-6 text-teal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z"></path></svg>
+                        </div>
+                        <h2 class="text-2xl font-bold text-slate-800">Communication</h2>
+                    </div>
+                    
+                    <ul class="space-y-4 text-slate-600">
+                        <li class="flex items-start bg-slate-50 p-4 rounded-lg border border-slate-100">
+                            <svg class="w-5 h-5 text-fdny-500 mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span>When implementing the plan, the FLS Director must communicate directions to building occupants by sounding an alarm or alert tone followed by an announcement.</span>
+                        </li>
+                        <li class="flex items-start bg-slate-50 p-4 rounded-lg border border-slate-100">
+                            <svg class="w-5 h-5 text-fdny-500 mr-3 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span>The announcement must be repeated or updated frequently to inform and reassure occupants.</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section id="contents" class="p-8 md:p-10 scroll-mt-6">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-gray-100 p-2.5 rounded-lg mr-4">
+                            <svg class="w-6 h-6 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                        </div>
+                        <h2 class="text-2xl font-bold text-slate-800">Plan Contents</h2>
+                    </div>
+                    <p class="text-slate-600 mb-6 leading-relaxed">
+                        A significant portion of the On-Site Exam tests your familiarity with the building's specific FDNY plan. Key contents include:
+                    </p>
+                    
+                    <div class="space-y-4">
+                        <div class="p-4 rounded-xl border-l-4 border-l-fdny-600 bg-white shadow-sm flex flex-col md:flex-row md:items-center">
+                            <div class="md:w-1/4 font-bold text-slate-800 mb-1 md:mb-0">Building Information</div>
+                            <div class="md:w-3/4 text-sm text-slate-600">Height, occupancy loading, use, and Fire Command Center communication capabilities (e.g., to elevators, fire pump rooms).</div>
+                        </div>
+                        
+                        <div class="p-4 rounded-xl border-l-4 border-l-indigo-500 bg-white shadow-sm flex flex-col md:flex-row md:items-center">
+                            <div class="md:w-1/4 font-bold text-slate-800 mb-1 md:mb-0">Staffing</div>
+                            <div class="md:w-3/4 text-sm text-slate-600">Designations, duties, and identification methods for all FLS staff.</div>
+                        </div>
+
+                        <div class="p-4 rounded-xl border-l-4 border-l-green-500 bg-white shadow-sm flex flex-col md:flex-row md:items-center">
+                            <div class="md:w-1/4 font-bold text-slate-800 mb-1 md:mb-0">Procedures</div>
+                            <div class="md:w-3/4 text-sm text-slate-600">Instructions for evacuation, elevator use, accounting for occupants, and assisting those requiring assistance.</div>
+                        </div>
+
+                        <div class="p-4 rounded-xl border-l-4 border-l-amber-500 bg-white shadow-sm flex flex-col md:flex-row md:items-center">
+                            <div class="md:w-1/4 font-bold text-slate-800 mb-1 md:mb-0">Comprehensive Additions</div>
+                            <div class="md:w-3/4 text-sm text-slate-600">Comprehensive plans must also include Emergency Action Plans for explosions, biological, chemical, nuclear incidents, and natural disasters.</div>
+                        </div>
+
+                        <div class="p-4 rounded-xl border-l-4 border-l-teal-500 bg-white shadow-sm flex flex-col md:flex-row md:items-center">
+                            <div class="md:w-1/4 font-bold text-slate-800 mb-1 md:mb-0">Maintenance Programs</div>
+                            <div class="md:w-3/4 text-sm text-slate-600">Records of maintenance for sprinklers, standpipes, fire alarms, emergency power, elevators, and smoke control systems.</div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <footer class="bg-slate-900 text-slate-400 py-8 mt-auto shrink-0">
+        <div class="container mx-auto px-4 text-center text-sm max-w-6xl">
+            <p>&copy; Study Guide formatting provided for educational purposes. Always refer to official FDNY materials for the N-85 Exam.</p>
+        </div>
+    </footer>
+
+    <!-- Back to top button (Mobile mainly) -->
+    <a href="#" class="fixed bottom-6 right-6 bg-fdny-600 text-white p-3 rounded-full shadow-lg md:hidden hover:bg-fdny-700 transition-colors z-50">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"></path></svg>
+    </a>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            const observerOptions = {
+                root: null,
+                rootMargin: '-20% 0px -60% 0px',
+                threshold: 0
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        // Remove active class from all
+                        navLinks.forEach(link => {
+                            link.classList.remove('active-nav-link');
+                        });
+                        
+                        // Add active class to corresponding link
+                        const id = entry.target.getAttribute('id');
+                        const activeLink = document.querySelector(`.nav-link[href="#${id}"]`);
+                        if (activeLink) {
+                            activeLink.classList.add('active-nav-link');
+                        }
+                    }
+                });
+            }, observerOptions);
+            
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+        });
+    </script>
+</body>
+</html>
